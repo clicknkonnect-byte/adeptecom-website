@@ -14,6 +14,27 @@ Connected GSC for `sc-domain:adeptecom.com` and audited indexing directly. Findi
 
 **Takeaway:** the content and on-page work have been sound; the bottleneck is indexing coverage and backlink authority, not content volume. Priorities going forward: (a) keep closing internal-link gaps like the one above, (b) actually execute the backlink batches logged weekly below — directory/citation links are what will move "Discovered — not indexed" pages into the index faster than more content will, (c) manually request indexing on the priority URLs listed above.
 
+## Week of 2026-11-16
+**New blog post:** [Shopify + TikTok Shop + Amazon inventory sync: how to stop overselling the same SKU](https://www.adeptecom.com/blog-shopify-multichannel-inventory-sync.html) &mdash; `blog-shopify-multichannel-inventory-sync.html`. With the original 8-post calendar and every seed keyword long covered, this week's pick followed the rotation across TikTok Shop, Amazon, Meta/Google Ads, Shopify, SEO, and AI automation: Shopify was the service area that had gone longest without new supporting content (last post 2026-08-31, nearly 11 weeks). This post targets a real cross-channel operational pain point for multichannel sellers &mdash; overselling the same SKU across Shopify, TikTok Shop, and Amazon &mdash; covering why sync delays happen even with no planning mistakes, the five most common failure points (one-way sync, variant-level mismatches, bundles drawing from shared stock, stale FBA buffers, app rate limits during LIVE/GMV Max spikes), and the fix (safety buffers sized to measured delay, one source of truth per SKU, faster sync around launches/LIVE events, variant-level audits, a standing oversell response). Links out to the existing listing-rejections post and into `service-shopify.html`. Card added to top of blog.html grid; URL added to sitemap.xml; homepage + blog.html lastmod bumped to 2026-11-16.
+
+**On-page refresh:** `service-shopify.html` &mdash; added a new FAQ entry ("How do you stop overselling when we sell on Shopify, TikTok Shop, and Amazon at once?") linking into the new post, tightened the hero image alt text from the generic "Shopify Store Development" to "Shopify store, product page, and checkout build", and bumped its sitemap lastmod to 2026-11-16. Single H1 and meta description confirmed still accurate and specific; kept the change small.
+
+**Keyword notes:** No GSC export present (`docs/gsc-latest.csv` missing) &mdash; watchlist maintained from the seed list above, with a new row added for "shopify multichannel inventory sync" targeting this week's post.
+
+**GEO / LLM crawlers:** `llms.txt` reviewed &mdash; services, results, and contact info current, no changes needed. `robots.txt` confirmed still allowing GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot, CCBot (plus ChatGPT-User, Claude-Web, anthropic-ai, Applebot-Extended).
+
+**Backlink / directory batch &mdash; submit these (rotation 2 of 4, fourth pass):**
+1. **UpCity** &mdash; https://upcity.com/get-listed &mdash; Category: `Digital Marketing Agency`, service tags: TikTok Marketing, Amazon Marketing, Paid Search, Paid Social, Shopify. Per the 2026-10-10 correction note, treat as a first-time submission unless a prior week's log explicitly confirmed it went live; paste the description below; add the new inventory-sync post as a portfolio link if the profile supports one.
+2. **Agency Spotter** &mdash; https://www.agencyspotter.com/claim-agency &mdash; Category: `Digital Marketing`, sub-specialty: E-commerce Marketing. First-time submission; paste the description below.
+3. **Crunchbase** &mdash; https://www.crunchbase.com/add-new &mdash; Organization type: `Company`, Industry: `Marketing`, `E-Commerce`. First-time submission; short description field: "AI-run, full-service TikTok Shop and performance-marketing agency for US & UK e-commerce brands. $100M+ revenue driven across 80+ brands." Website: https://www.adeptecom.com
+4. **LinkedIn company page** &mdash; https://www.linkedin.com/company/setup/new/ &mdash; First-time submission; About section: paste the description below; list Services (TikTok Shop, Amazon, Meta Ads, Google Ads, Shopify, SEO, AI Automation) in the Products/Services tab.
+
+_Paste description for all of the above:_ "Adeptecom is an AI-run, full-service TikTok Shop and performance-marketing agency for US & UK e-commerce brands. We connect every channel through its official API and run continuous audits, research, and scaling with AI agents — TikTok Shop & affiliate, Amazon brand & PPC, Meta & Google Ads, Shopify, and SEO. $100M+ revenue driven across 80+ brands." Website: https://www.adeptecom.com
+
+_Next rotation (week of 2026-11-23) continues the fourth pass: Bing Places, Trustpilot, Shopify Partners directory, TikTok Shop Partner directory, Yelp. (Google Business Profile remains excluded from the rotation per the owner — see 2026-10-10 correction note above.)_
+
+---
+
 ## Keyword watchlist
 | Keyword | Priority | Target page | Notes |
 |---|---|---|---|
@@ -38,6 +59,7 @@ Connected GSC for `sc-domain:adeptecom.com` and audited indexing directly. Findi
 | tiktok gmv max | Med | service-tiktok-shop.html, blog-tiktok-gmv-max-guide.html | new post targets this long-tail this week; GMV Max was named in the service page's meta description and schema since setup but had no supporting post or FAQ link until now |
 | meta advantage+ shopping | Med | service-meta-ads.html, blog-meta-advantage-plus-shopping.html | new post targets this long-tail this week; mirrors the PMax (Google) and GMV Max (TikTok) pattern — Advantage+ had no supporting post or FAQ link on `service-meta-ads.html` before this |
 | black friday / cyber monday tiktok shop & amazon | Med | service-tiktok-shop.html, service-amazon.html, blog-bfcm-2026-checklist.html | new seasonal post targets this week; timely for the Nov–Dec peak-selling window, first post to cover both channels' platform-specific deadlines (FBA cutoffs, deal submission windows) in one place |
+| shopify multichannel inventory sync | Med | service-shopify.html, blog-shopify-multichannel-inventory-sync.html | new post targets this week; Shopify was the longest-neglected service area (no new post since 2026-08-31) |
 
 _No `docs/gsc-latest.csv` found this run — table maintained from the seed keyword list. Drop real Google Search Console export at that path to switch to live query data (top queries, clicks, impressions, position)._
 
